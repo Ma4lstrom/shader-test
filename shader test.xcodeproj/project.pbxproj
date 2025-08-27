@@ -1,0 +1,173 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		B9E2BF9D2E5EB111004320FA /* shader test.metallib */ = {isa = PBXFileReference; explicitFileType = "archive.metal-library"; includeInIndex = 0; path = "shader test.metallib"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B9E2BF9F2E5EB111004320FA /* shader test */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "shader test";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXGroup section */
+		B9E2BF962E5EB111004320FA = {
+			isa = PBXGroup;
+			children = (
+				B9E2BF9F2E5EB111004320FA /* shader test */,
+				B9E2BF9E2E5EB111004320FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B9E2BF9E2E5EB111004320FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B9E2BF9D2E5EB111004320FA /* shader test.metallib */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B9E2BF9C2E5EB111004320FA /* shader test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B9E2BFA42E5EB111004320FA /* Build configuration list for PBXNativeTarget "shader test" */;
+			buildPhases = (
+				B9E2BF9B2E5EB111004320FA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B9E2BF9F2E5EB111004320FA /* shader test */,
+			);
+			name = "shader test";
+			packageProductDependencies = (
+			);
+			productName = "shader test";
+			productReference = B9E2BF9D2E5EB111004320FA /* shader test.metallib */;
+			productType = "com.apple.product-type.metal-library";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B9E2BF972E5EB111004320FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					B9E2BF9C2E5EB111004320FA = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = B9E2BF9A2E5EB111004320FA /* Build configuration list for PBXProject "shader test" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B9E2BF962E5EB111004320FA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B9E2BF9E2E5EB111004320FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B9E2BF9C2E5EB111004320FA /* shader test */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B9E2BF9B2E5EB111004320FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B9E2BFA22E5EB111004320FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEVELOPMENT_TEAM = Y2LH3BYP63;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		B9E2BFA32E5EB111004320FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEVELOPMENT_TEAM = Y2LH3BYP63;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		B9E2BFA52E5EB111004320FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = Y2LH3BYP63;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VERSIONING_SYSTEM = "";
+			};
+			name = Debug;
+		};
+		B9E2BFA62E5EB111004320FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = Y2LH3BYP63;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VERSIONING_SYSTEM = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B9E2BF9A2E5EB111004320FA /* Build configuration list for PBXProject "shader test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9E2BFA22E5EB111004320FA /* Debug */,
+				B9E2BFA32E5EB111004320FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B9E2BFA42E5EB111004320FA /* Build configuration list for PBXNativeTarget "shader test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9E2BFA52E5EB111004320FA /* Debug */,
+				B9E2BFA62E5EB111004320FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B9E2BF972E5EB111004320FA /* Project object */;
+}
